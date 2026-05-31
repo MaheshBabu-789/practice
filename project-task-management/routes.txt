@@ -1,0 +1,333 @@
+Nice question 👍
+This is the **right moment** to pause and see the **full picture** of your backend.
+
+I’ll give you:
+
+1️⃣ **How many routes exist**
+2️⃣ **Each route URL (exact Postman link)**
+3️⃣ **Method (GET / POST / PUT)**
+4️⃣ **Who can access (ADMIN / DEVELOPER)**
+5️⃣ **What body / headers to send in Postman**
+
+No confusion, simple table-style explanation 👇
+
+---
+
+## 🔢 TOTAL ROUTES IN YOUR PROJECT
+
+You currently have **10 main API routes** (excluding `/health`).
+
+---
+
+## 🩺 0. Health Check
+
+### ✅ Health
+
+* **Method:** GET
+* **URL:**
+
+```
+http://localhost:5000/health
+```
+
+* **Auth:** ❌ No token
+* **Use:** Check if server is running
+
+---
+
+## 🔐 1. AUTH ROUTES (2 routes)
+
+Base path:
+
+```
+/api/auth
+```
+
+### 1️⃣ Register User
+
+* **Method:** POST
+* **URL:**
+
+```
+http://localhost:5000/api/auth/register
+```
+
+* **Auth:** ❌ No token
+* **Body (JSON):**
+
+```json
+{
+  "name": "Admin",
+  "email": "admin@example.com",
+  "password": "admin123",
+  "role": "ADMIN"
+}
+```
+
+👉 For developer:
+
+```json
+{
+  "name": "Dev User",
+  "email": "dev@example.com",
+  "password": "dev123"
+}
+```
+
+(role defaults to `DEVELOPER`)
+
+---
+
+### 2️⃣ Login User
+
+* **Method:** POST
+* **URL:**
+
+```
+http://localhost:5000/api/auth/login
+```
+
+* **Auth:** ❌ No token
+* **Body (JSON):**
+
+```json
+{
+  "email": "admin@example.com",
+  "password": "admin123"
+}
+```
+
+📌 **Response gives JWT token** → COPY THIS
+
+---
+
+## 👤 2. USERS ROUTES (1 route)
+
+Base path:
+
+```
+/api/users
+```
+
+### 3️⃣ Get All Users
+
+* **Method:** GET
+* **URL:**
+
+```
+http://localhost:5000/api/users
+```
+
+* **Auth:** ✅ Required
+* **Role:** ✅ ADMIN only
+* **Headers (Postman):**
+
+```
+Authorization: Bearer <ADMIN_TOKEN>
+```
+
+✔️ Returns all users
+
+---
+
+## 📁 3. PROJECTS ROUTES (3 routes)
+
+Base path:
+
+```
+/api/projects
+```
+
+### 4️⃣ Create Project
+
+* **Method:** POST
+* **URL:**
+
+```
+http://localhost:5000/api/projects
+```
+
+* **Auth:** ✅
+* **Role:** ADMIN
+* **Headers:**
+
+```
+Authorization: Bearer <ADMIN_TOKEN>
+```
+
+* **Body (JSON):**
+
+```json
+{
+  "name": "Task Management App",
+  "description": "Backend project"
+}
+```
+
+---
+
+### 5️⃣ Get All Projects
+
+* **Method:** GET
+* **URL:**
+
+```
+http://localhost:5000/api/projects
+```
+
+* **Auth:** ✅
+* **Role:** ADMIN / DEVELOPER
+* **Headers:**
+
+```
+Authorization: Bearer <TOKEN>
+```
+
+---
+
+### 6️⃣ Get Project By ID
+
+* **Method:** GET
+* **URL:**
+
+```
+http://localhost:5000/api/projects/1
+```
+
+* **Auth:** ✅
+* **Role:** ADMIN / DEVELOPER
+
+---
+
+## ✅ 4. TASKS ROUTES (4 routes)
+
+Base path:
+
+```
+/api/tasks
+```
+
+### 7️⃣ Create Task
+
+* **Method:** POST
+* **URL:**
+
+```
+http://localhost:5000/api/tasks
+```
+
+* **Auth:** ✅
+* **Role:** ADMIN
+* **Headers:**
+
+```
+Authorization: Bearer <ADMIN_TOKEN>
+```
+
+* **Body (JSON):**
+
+```json
+{
+  "title": "Build login API",
+  "assignedTo": 2
+}
+```
+
+---
+
+### 8️⃣ Get Tasks
+
+* **Method:** GET
+* **URL:**
+
+```
+http://localhost:5000/api/tasks
+```
+
+* **Auth:** ✅
+* **Role:**
+
+  * ADMIN → all tasks
+  * DEVELOPER → only assigned tasks
+
+---
+
+### 9️⃣ Update Task Status (Developer)
+
+* **Method:** PUT
+* **URL:**
+
+```
+http://localhost:5000/api/tasks/1/status
+```
+
+* **Auth:** ✅
+* **Role:** DEVELOPER
+* **Body (JSON):**
+
+```json
+{
+  "status": "IN_PROGRESS"
+}
+```
+
+---
+
+### 🔟 Update Task Meta (Admin)
+
+* **Method:** PUT
+* **URL:**
+
+```
+http://localhost:5000/api/tasks/1
+```
+
+* **Auth:** ✅
+* **Role:** ADMIN
+* **Body (JSON):**
+
+```json
+{
+  "title": "Build secure login API"
+}
+```
+
+---
+
+## 🧠 HOW TO USE POSTMAN (Golden Rule)
+
+### Always do this order:
+
+1️⃣ Register
+2️⃣ Login → copy token
+3️⃣ Set header:
+
+```
+Authorization: Bearer <token>
+```
+
+4️⃣ Call protected APIs
+
+---
+
+## 🧮 FINAL COUNT
+
+| Module    | Routes        |
+| --------- | ------------- |
+| Auth      | 2             |
+| Users     | 1             |
+| Projects  | 3             |
+| Tasks     | 4             |
+| Health    | 1             |
+| **TOTAL** | **11 routes** |
+
+---
+
+If you want next, I can:
+
+* 🔥 Give **Postman collection JSON**
+* 🔥 Draw **full request → middleware → controller → service → DB flow**
+* 🔥 Make this **interview explanation**
+* 🔥 Add **Swagger / API docs**
+
+Just tell me what’s next 🚀

@@ -1,0 +1,14 @@
+node_modules/
+.env
+dist/
+ca.pem
+
+# Developer-only files
+IMPLEMENTATION_PLAN.md
+folder structure.txt
+db-schema.dbml
+API_REFERENCE.http
+postman_collection.json
+FRONTEND_GUIDE.md
+cluade_memory.txt
+project_review.md

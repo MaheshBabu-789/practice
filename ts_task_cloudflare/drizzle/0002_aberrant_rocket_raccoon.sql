@@ -1,0 +1,1 @@
+ALTER TABLE "tasks" ADD COLUMN "hello" text DEFAULT 'world';

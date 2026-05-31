@@ -1,0 +1,2252 @@
+[
+    {
+      "storeName": "Sharma Electronics",
+      "address": "12, MG Road, Connaught Place",
+      "city": "New Delhi",
+      "cityPincode": "110001",
+      "contactPerson": "Rajesh Sharma",
+      "contactPhone": "9876543201",
+      "remarks": "Corner shop, ground floor"
+    },
+    {
+      "storeName": "Mehta Mobiles",
+      "address": "45, Linking Road, Bandra West",
+      "city": "Mumbai",
+      "cityPincode": "400050",
+      "contactPerson": "Priya Mehta",
+      "contactPhone": "9876543202",
+      "remarks": "Two placements — front fascia and side wall"
+    },
+    {
+      "storeName": "Reddy Digital",
+      "address": "23, Brigade Road, MG Road Area",
+      "city": "Bangalore",
+      "cityPincode": "560001",
+      "contactPerson": "Suresh Reddy",
+      "contactPhone": "9876543203",
+      "remarks": null
+    },
+    {
+      "storeName": "Kumar Enterprises",
+      "address": "8, Anna Salai, T. Nagar",
+      "city": "Chennai",
+      "cityPincode": "600017",
+      "contactPerson": "Aravind Kumar",
+      "contactPhone": "9876543204",
+      "remarks": "Ground floor, near metro station"
+    },
+    {
+      "storeName": "Rao Electronics",
+      "address": "33, Jubilee Hills, Road No. 36",
+      "city": "Hyderabad",
+      "cityPincode": "500033",
+      "contactPerson": "Venkat Rao",
+      "contactPhone": "9876543205",
+      "remarks": null
+    },
+    {
+      "storeName": "Joshi Mart",
+      "address": "17, FC Road, Shivajinagar",
+      "city": "Pune",
+      "cityPincode": "411005",
+      "contactPerson": "Deepak Joshi",
+      "contactPhone": "9876543206",
+      "remarks": "Flex board on entrance arch"
+    },
+    {
+      "storeName": "Ghosh Traders",
+      "address": "56, Park Street, Esplanade",
+      "city": "Kolkata",
+      "cityPincode": "700016",
+      "contactPerson": "Bimal Ghosh",
+      "contactPhone": "9876543207",
+      "remarks": "ACP board preferred"
+    },
+    {
+      "storeName": "Patel Stores",
+      "address": "78, CG Road, Navrangpura",
+      "city": "Ahmedabad",
+      "cityPincode": "380009",
+      "contactPerson": "Hitesh Patel",
+      "contactPhone": "9876543208",
+      "remarks": null
+    },
+    {
+      "storeName": "Gupta Fashion",
+      "address": "21, MI Road, Sindhi Camp",
+      "city": "Jaipur",
+      "cityPincode": "302001",
+      "contactPerson": "Kavita Gupta",
+      "contactPhone": "9876543209",
+      "remarks": "Large storefront — 14 ft wide"
+    },
+    {
+      "storeName": "Srivastava Agencies",
+      "address": "44, Hazratganj, MG Marg",
+      "city": "Lucknow",
+      "cityPincode": "226001",
+      "contactPerson": "Alok Srivastava",
+      "contactPhone": "9876543210",
+      "remarks": null
+    },
+    {
+      "storeName": "Desai Hardware",
+      "address": "91, Ring Road, Adajan",
+      "city": "Surat",
+      "cityPincode": "395009",
+      "contactPerson": "Nilesh Desai",
+      "contactPhone": "9123456701",
+      "remarks": "Roof-top placement also available"
+    },
+    {
+      "storeName": "Agarwal Medicals",
+      "address": "15, Naveen Market, Civil Lines",
+      "city": "Kanpur",
+      "cityPincode": "208001",
+      "contactPerson": "Pooja Agarwal",
+      "contactPhone": "9123456702",
+      "remarks": null
+    },
+    {
+      "storeName": "Wankhede Electronics",
+      "address": "37, Sitabuldi, Central Avenue",
+      "city": "Nagpur",
+      "cityPincode": "440012",
+      "contactPerson": "Sachin Wankhede",
+      "contactPhone": "9123456703",
+      "remarks": "LED board near entrance"
+    },
+    {
+      "storeName": "Chouhan Mobiles",
+      "address": "62, MG Road, Sapna Sangeeta",
+      "city": "Indore",
+      "cityPincode": "452001",
+      "contactPerson": "Manish Chouhan",
+      "contactPhone": "9123456704",
+      "remarks": null
+    },
+    {
+      "storeName": "Kamble Enterprises",
+      "address": "28, Shivaji Path, Naupada",
+      "city": "Thane",
+      "cityPincode": "400602",
+      "contactPerson": "Ranjit Kamble",
+      "contactPhone": "9123456705",
+      "remarks": "First floor — staircase signage needed"
+    },
+    {
+      "storeName": "Mishra Traders",
+      "address": "74, New Market, Bittan Market",
+      "city": "Bhopal",
+      "cityPincode": "462001",
+      "contactPerson": "Neeraj Mishra",
+      "contactPhone": "9123456706",
+      "remarks": null
+    },
+    {
+      "storeName": "Naidu Digital",
+      "address": "19, Beach Road, MVP Colony",
+      "city": "Visakhapatnam",
+      "cityPincode": "530017",
+      "contactPerson": "Prasad Naidu",
+      "contactPhone": "9123456707",
+      "remarks": "Sea-facing fascia — weatherproof material required"
+    },
+    {
+      "storeName": "Deshpande Furnitures",
+      "address": "53, Pimpri Market, Pimpri",
+      "city": "Pimpri-Chinchwad",
+      "cityPincode": "411017",
+      "contactPerson": "Ashish Deshpande",
+      "contactPhone": "9123456708",
+      "remarks": null
+    },
+    {
+      "storeName": "Singh Stores",
+      "address": "41, Exhibition Road, Patna City",
+      "city": "Patna",
+      "cityPincode": "800001",
+      "contactPerson": "Arvind Singh",
+      "contactPhone": "9123456709",
+      "remarks": "Two boards — front and gable end"
+    },
+    {
+      "storeName": "Shah Agencies",
+      "address": "86, Sayajigunj, RC Dutt Road",
+      "city": "Vadodara",
+      "cityPincode": "390005",
+      "contactPerson": "Hiral Shah",
+      "contactPhone": "9123456710",
+      "remarks": null
+    },
+    {
+      "storeName": "Tyagi Electronics",
+      "address": "14, Kavi Nagar, GT Road",
+      "city": "Ghaziabad",
+      "cityPincode": "201001",
+      "contactPerson": "Rakesh Tyagi",
+      "contactPhone": "8765432101",
+      "remarks": "Corner plot — two-sided visibility"
+    },
+    {
+      "storeName": "Anand Mobiles",
+      "address": "67, Chaura Bazaar, Model Town",
+      "city": "Ludhiana",
+      "cityPincode": "141001",
+      "contactPerson": "Gurpreet Anand",
+      "contactPhone": "8765432102",
+      "remarks": null
+    },
+    {
+      "storeName": "Mathur Fashion",
+      "address": "32, Sanjay Place, Sadar Bazaar",
+      "city": "Agra",
+      "cityPincode": "282001",
+      "contactPerson": "Sunita Mathur",
+      "contactPhone": "8765432103",
+      "remarks": "Flex + ACP combination preferred"
+    },
+    {
+      "storeName": "Kulkarni Mart",
+      "address": "25, College Road, Gangapur Road",
+      "city": "Nashik",
+      "cityPincode": "422005",
+      "contactPerson": "Vinayak Kulkarni",
+      "contactPhone": "8765432104",
+      "remarks": null
+    },
+    {
+      "storeName": "Yadav Hardware",
+      "address": "48, NIT Market, Sector 15",
+      "city": "Faridabad",
+      "cityPincode": "121007",
+      "contactPerson": "Ramesh Yadav",
+      "contactPhone": "8765432105",
+      "remarks": "Pillar wraps requested"
+    },
+    {
+      "storeName": "Bansal Medicals",
+      "address": "73, Sadar Bazar, Begum Bridge",
+      "city": "Meerut",
+      "cityPincode": "250001",
+      "contactPerson": "Seema Bansal",
+      "contactPhone": "8765432106",
+      "remarks": null
+    },
+    {
+      "storeName": "Thakkar Traders",
+      "address": "39, Dhebar Road, Kalawad Road",
+      "city": "Rajkot",
+      "cityPincode": "360001",
+      "contactPerson": "Bhavesh Thakkar",
+      "contactPhone": "8765432107",
+      "remarks": "Large gable end available"
+    },
+    {
+      "storeName": "Pandey Enterprises",
+      "address": "55, Godaulia, Lanka",
+      "city": "Varanasi",
+      "cityPincode": "221001",
+      "contactPerson": "Shivam Pandey",
+      "contactPhone": "8765432108",
+      "remarks": null
+    },
+    {
+      "storeName": "Lone Electronics",
+      "address": "16, Residency Road, Lal Chowk",
+      "city": "Srinagar",
+      "cityPincode": "190001",
+      "contactPerson": "Imtiyaz Lone",
+      "contactPhone": "8765432109",
+      "remarks": "Cold-weather installation — plan accordingly"
+    },
+    {
+      "storeName": "Kaur Mobiles",
+      "address": "82, Lawrence Road, Hall Bazaar",
+      "city": "Amritsar",
+      "cityPincode": "143001",
+      "contactPerson": "Harpreet Kaur",
+      "contactPhone": "8765432110",
+      "remarks": null
+    },
+    {
+      "storeName": "Tripathi Stores",
+      "address": "29, Johnstonganj, Civil Lines",
+      "city": "Prayagraj",
+      "cityPincode": "211001",
+      "contactPerson": "Vivek Tripathi",
+      "contactPhone": "7890123401",
+      "remarks": "Near Sangam Road junction"
+    },
+    {
+      "storeName": "Oraon Agencies",
+      "address": "47, Main Road, Lalpur",
+      "city": "Ranchi",
+      "cityPincode": "834001",
+      "contactPerson": "Sunil Oraon",
+      "contactPhone": "7890123402",
+      "remarks": null
+    },
+    {
+      "storeName": "Mukherjee Traders",
+      "address": "64, GT Road, Shibpur",
+      "city": "Howrah",
+      "cityPincode": "711102",
+      "contactPerson": "Tapas Mukherjee",
+      "contactPhone": "7890123403",
+      "remarks": "Busy intersection — high visibility"
+    },
+    {
+      "storeName": "Subramanian Mart",
+      "address": "18, Avinashi Road, RS Puram",
+      "city": "Coimbatore",
+      "cityPincode": "641002",
+      "contactPerson": "Karthik Subramanian",
+      "contactPhone": "7890123404",
+      "remarks": null
+    },
+    {
+      "storeName": "Raju Digital",
+      "address": "93, Eluru Road, Gandhi Nagar",
+      "city": "Vijayawada",
+      "cityPincode": "520003",
+      "contactPerson": "Mohan Raju",
+      "contactPhone": "7890123405",
+      "remarks": "LED board on top parapet"
+    },
+    {
+      "storeName": "Rathore Fashion",
+      "address": "36, Nai Sarak, Station Road",
+      "city": "Jodhpur",
+      "cityPincode": "342001",
+      "contactPerson": "Ajay Rathore",
+      "contactPhone": "7890123406",
+      "remarks": null
+    },
+    {
+      "storeName": "Selvam Electronics",
+      "address": "71, Town Hall Road, Anna Nagar",
+      "city": "Madurai",
+      "cityPincode": "625020",
+      "contactPerson": "Murugan Selvam",
+      "contactPhone": "7890123407",
+      "remarks": "Three placements planned across facade"
+    },
+    {
+      "storeName": "Sahu Mobiles",
+      "address": "24, GE Road, Shankar Nagar",
+      "city": "Raipur",
+      "cityPincode": "492007",
+      "contactPerson": "Dilip Sahu",
+      "contactPhone": "7890123408",
+      "remarks": null
+    },
+    {
+      "storeName": "Sharma Hardware",
+      "address": "58, Gumanpura Market, DC Colony",
+      "city": "Kota",
+      "cityPincode": "324009",
+      "contactPerson": "Hemant Sharma",
+      "contactPhone": "7890123409",
+      "remarks": "Narrow lane — require smaller board"
+    },
+    {
+      "storeName": "Bedi Enterprises",
+      "address": "12, Sector 17 Market, Phase 1",
+      "city": "Chandigarh",
+      "cityPincode": "160017",
+      "contactPerson": "Parveen Bedi",
+      "contactPhone": "7890123410",
+      "remarks": null
+    },
+    {
+      "storeName": "Bora Traders",
+      "address": "45, GS Road, Bhangagarh",
+      "city": "Guwahati",
+      "cityPincode": "781005",
+      "contactPerson": "Pradip Bora",
+      "contactPhone": "9988776601",
+      "remarks": "Monsoon-resistant material preferred"
+    },
+    {
+      "storeName": "Patil Stores",
+      "address": "83, Hotgi Road, Budhwar Peth",
+      "city": "Solapur",
+      "cityPincode": "413001",
+      "contactPerson": "Suhas Patil",
+      "contactPhone": "9988776602",
+      "remarks": null
+    },
+    {
+      "storeName": "Angadi Medicals",
+      "address": "37, Lamington Road, Old Hubli",
+      "city": "Hubballi",
+      "cityPincode": "580020",
+      "contactPerson": "Basavraj Angadi",
+      "contactPhone": "9988776603",
+      "remarks": "Wall painting also requested"
+    },
+    {
+      "storeName": "Murugan Agencies",
+      "address": "62, Main Guard Street, Srirangam",
+      "city": "Tiruchirappalli",
+      "cityPincode": "620006",
+      "contactPerson": "Senthil Murugan",
+      "contactPhone": "9988776604",
+      "remarks": null
+    },
+    {
+      "storeName": "Saxena Electronics",
+      "address": "19, Kutchery Road, Civil Lines",
+      "city": "Bareilly",
+      "cityPincode": "243001",
+      "contactPerson": "Anurag Saxena",
+      "contactPhone": "9988776605",
+      "remarks": "Two-storey building — full-height flex"
+    },
+    {
+      "storeName": "Gowda Mobiles",
+      "address": "76, Sayyaji Rao Road, Devaraja Mohalla",
+      "city": "Mysuru",
+      "cityPincode": "570001",
+      "contactPerson": "Suresh Gowda",
+      "contactPhone": "9988776606",
+      "remarks": null
+    },
+    {
+      "storeName": "Velmurugan Mart",
+      "address": "41, Kumaran Road, Palladam Road",
+      "city": "Tiruppur",
+      "cityPincode": "641601",
+      "contactPerson": "Velmurugan S",
+      "contactPhone": "9988776607",
+      "remarks": "Textile market area — high footfall"
+    },
+    {
+      "storeName": "Arora Fashion",
+      "address": "28, MG Road, DLF Cyber City",
+      "city": "Gurugram",
+      "cityPincode": "122002",
+      "contactPerson": "Simran Arora",
+      "contactPhone": "9988776608",
+      "remarks": null
+    },
+    {
+      "storeName": "Khan Traders",
+      "address": "55, Upper Kot, Uparkot",
+      "city": "Aligarh",
+      "cityPincode": "202001",
+      "contactPerson": "Salim Khan",
+      "contactPhone": "9988776609",
+      "remarks": "ACP board — metal structure needed"
+    },
+    {
+      "storeName": "Vohra Hardware",
+      "address": "88, Phagwara Gate, Nakodar Road",
+      "city": "Jalandhar",
+      "cityPincode": "144001",
+      "contactPerson": "Rahul Vohra",
+      "contactPhone": "9988776610",
+      "remarks": null
+    },
+    {
+      "storeName": "Mohanty Enterprises",
+      "address": "34, Bapuji Nagar, Unit IV",
+      "city": "Bhubaneswar",
+      "cityPincode": "751009",
+      "contactPerson": "Srikant Mohanty",
+      "contactPhone": "9112233401",
+      "remarks": "New showroom — branding from scratch"
+    },
+    {
+      "storeName": "Gounder Digital",
+      "address": "71, Omalur Road, Hasthampatti",
+      "city": "Salem",
+      "cityPincode": "636007",
+      "contactPerson": "Palani Gounder",
+      "contactPhone": "9112233402",
+      "remarks": null
+    },
+    {
+      "storeName": "Ansari Stores",
+      "address": "47, Delhi Road, Rampur Road",
+      "city": "Moradabad",
+      "cityPincode": "244001",
+      "contactPerson": "Nadeem Ansari",
+      "contactPhone": "9112233403",
+      "remarks": "Brass market area — dusty environment"
+    },
+    {
+      "storeName": "Shaikh Medicals",
+      "address": "16, Station Road, Narpoli",
+      "city": "Bhiwandi",
+      "cityPincode": "421302",
+      "contactPerson": "Rizwan Shaikh",
+      "contactPhone": "9112233404",
+      "remarks": null
+    },
+    {
+      "storeName": "Chauhan Agencies",
+      "address": "63, Court Road, Subhash Nagar",
+      "city": "Saharanpur",
+      "cityPincode": "247001",
+      "contactPerson": "Devendra Chauhan",
+      "contactPhone": "9112233405",
+      "remarks": "Roof board available"
+    },
+    {
+      "storeName": "Prasad Traders",
+      "address": "92, Brodipet, Arundelpet",
+      "city": "Guntur",
+      "cityPincode": "522002",
+      "contactPerson": "Srinivas Prasad",
+      "contactPhone": "9112233406",
+      "remarks": null
+    },
+    {
+      "storeName": "Pareek Electronics",
+      "address": "27, Rani Bazaar, Kote Gate",
+      "city": "Bikaner",
+      "cityPincode": "334001",
+      "contactPerson": "Ramkishore Pareek",
+      "contactPhone": "9112233407",
+      "remarks": "Desert climate — UV-resistant vinyl required"
+    },
+    {
+      "storeName": "Gawande Mobiles",
+      "address": "54, Rajkamal Chowk, Irwin Square",
+      "city": "Amravati",
+      "cityPincode": "444601",
+      "contactPerson": "Pravin Gawande",
+      "contactPhone": "9112233408",
+      "remarks": null
+    },
+    {
+      "storeName": "Dixit Mart",
+      "address": "39, Sector 18 Market, Atta Market",
+      "city": "Noida",
+      "cityPincode": "201301",
+      "contactPerson": "Aakash Dixit",
+      "contactPhone": "9112233409",
+      "remarks": "Mall-facing unit — high visibility"
+    },
+    {
+      "storeName": "Mahato Hardware",
+      "address": "78, Bistupur Market, Sakchi",
+      "city": "Jamshedpur",
+      "cityPincode": "831001",
+      "contactPerson": "Birendra Mahato",
+      "contactPhone": "9112233410",
+      "remarks": null
+    },
+    {
+      "storeName": "Tiwari Fashion",
+      "address": "21, Nehru Nagar, Durg Road",
+      "city": "Bhilai",
+      "cityPincode": "490001",
+      "contactPerson": "Kavindra Tiwari",
+      "contactPhone": "8899001201",
+      "remarks": "Steel city — industrial area nearby"
+    },
+    {
+      "storeName": "Mohapatra Traders",
+      "address": "66, Badambadi, Buxi Bazaar",
+      "city": "Cuttack",
+      "cityPincode": "753001",
+      "contactPerson": "Bibhuti Mohapatra",
+      "contactPhone": "8899001202",
+      "remarks": null
+    },
+    {
+      "storeName": "Saxena Enterprises",
+      "address": "44, Glass Market, Sadar Bazaar",
+      "city": "Firozabad",
+      "cityPincode": "283203",
+      "contactPerson": "Deepak Saxena",
+      "contactPhone": "8899001203",
+      "remarks": "Glass bangle market — foot traffic high"
+    },
+    {
+      "storeName": "Thomas Stores",
+      "address": "17, MG Road, Ernakulam",
+      "city": "Kochi",
+      "cityPincode": "682011",
+      "contactPerson": "Biju Thomas",
+      "contactPhone": "8899001204",
+      "remarks": null
+    },
+    {
+      "storeName": "Bharwad Medicals",
+      "address": "81, Ghoga Circle, Waghawadi Road",
+      "city": "Bhavnagar",
+      "cityPincode": "364001",
+      "contactPerson": "Jayesh Bharwad",
+      "contactPhone": "8899001205",
+      "remarks": "Small frontage — compact board needed"
+    },
+    {
+      "storeName": "Rawat Agencies",
+      "address": "33, Paltan Bazaar, Gandhi Road",
+      "city": "Dehradun",
+      "cityPincode": "248001",
+      "contactPerson": "Mohan Rawat",
+      "contactPhone": "8899001206",
+      "remarks": null
+    },
+    {
+      "storeName": "Sarkar Digital",
+      "address": "58, Benachity Market, Steel Township",
+      "city": "Durgapur",
+      "cityPincode": "713213",
+      "contactPerson": "Subhash Sarkar",
+      "contactPhone": "8899001207",
+      "remarks": "Industrial township — weekend access only"
+    },
+    {
+      "storeName": "Banerjee Mobiles",
+      "address": "25, GT Road, Burnpur Road",
+      "city": "Asansol",
+      "cityPincode": "713301",
+      "contactPerson": "Dipankar Banerjee",
+      "contactPhone": "8899001208",
+      "remarks": null
+    },
+    {
+      "storeName": "Patil Mart",
+      "address": "73, Shivaji Nagar, Station Road",
+      "city": "Nanded",
+      "cityPincode": "431601",
+      "contactPerson": "Santosh Patil",
+      "contactPhone": "8899001209",
+      "remarks": "Pilgrimage city — high season in October"
+    },
+    {
+      "storeName": "Desai Electronics",
+      "address": "14, Station Road, Rajarampuri",
+      "city": "Kolhapur",
+      "cityPincode": "416008",
+      "contactPerson": "Anil Desai",
+      "contactPhone": "8899001210",
+      "remarks": null
+    },
+    {
+      "storeName": "Lal Fashion",
+      "address": "49, Nala Bazaar, Madar Gate",
+      "city": "Ajmer",
+      "cityPincode": "305001",
+      "contactPerson": "Suresh Lal",
+      "contactPhone": "9667788101",
+      "remarks": "Dargah area — high footfall all year"
+    },
+    {
+      "storeName": "Biradar Traders",
+      "address": "86, Super Market, Station Road",
+      "city": "Kalaburagi",
+      "cityPincode": "585101",
+      "contactPerson": "Shivappa Biradar",
+      "contactPhone": "9667788102",
+      "remarks": null
+    },
+    {
+      "storeName": "Shrivastava Hardware",
+      "address": "38, Sadar Bazaar, Sipri Road",
+      "city": "Jhansi",
+      "cityPincode": "284001",
+      "contactPerson": "Arun Shrivastava",
+      "contactPhone": "9667788103",
+      "remarks": "Heritage city — no neon, flex only"
+    },
+    {
+      "storeName": "Trivedi Stores",
+      "address": "65, Freeganj, Clock Tower",
+      "city": "Ujjain",
+      "cityPincode": "456001",
+      "contactPerson": "Pandit Trivedi",
+      "contactPhone": "9667788104",
+      "remarks": null
+    },
+    {
+      "storeName": "Das Enterprises",
+      "address": "22, Sevoke Road, Hill Cart Road",
+      "city": "Siliguri",
+      "cityPincode": "734001",
+      "contactPerson": "Pintu Das",
+      "contactPhone": "9667788105",
+      "remarks": "Tea garden region — morning mist, use anti-fade material"
+    },
+    {
+      "storeName": "Sindhi Medicals",
+      "address": "47, Central Avenue, Camp No. 4",
+      "city": "Ulhasnagar",
+      "cityPincode": "421003",
+      "contactPerson": "Gopal Sindhi",
+      "contactPhone": "9667788106",
+      "remarks": null
+    },
+    {
+      "storeName": "Dogra Agencies",
+      "address": "79, Residency Road, Shalamar Road",
+      "city": "Jammu",
+      "cityPincode": "180001",
+      "contactPerson": "Rakesh Dogra",
+      "contactPhone": "9667788107",
+      "remarks": "Near Gandhi Nagar chowk"
+    },
+    {
+      "storeName": "Wable Digital",
+      "address": "36, Miraj Road, Mangalwar Peth",
+      "city": "Sangli",
+      "cityPincode": "416416",
+      "contactPerson": "Vijay Wable",
+      "contactPhone": "9667788108",
+      "remarks": null
+    },
+    {
+      "storeName": "Shetty Mobiles",
+      "address": "91, Hampankatta, KS Rao Road",
+      "city": "Mangaluru",
+      "cityPincode": "575001",
+      "contactPerson": "Suresh Shetty",
+      "contactPhone": "9667788109",
+      "remarks": "Coastal city — corrosion-resistant fittings needed"
+    },
+    {
+      "storeName": "Gounder Mart",
+      "address": "54, Perundurai Road, Gandhipuram",
+      "city": "Erode",
+      "cityPincode": "638001",
+      "contactPerson": "Arumugam Gounder",
+      "contactPhone": "9667788110",
+      "remarks": null
+    },
+    {
+      "storeName": "Patil Electronics",
+      "address": "29, Kirloskar Road, Shahpur",
+      "city": "Belagavi",
+      "cityPincode": "590001",
+      "contactPerson": "Shashidhar Patil",
+      "contactPhone": "9554433201",
+      "remarks": "Border city — Kannada & Marathi signage both needed"
+    },
+    {
+      "storeName": "Rajendran Traders",
+      "address": "68, High Ground Road, Jothipuram",
+      "city": "Tirunelveli",
+      "cityPincode": "627011",
+      "contactPerson": "Ganesan Rajendran",
+      "contactPhone": "9554433202",
+      "remarks": null
+    },
+    {
+      "storeName": "Shaikh Fashion",
+      "address": "43, Camp Road, Malegaon Camp",
+      "city": "Malegaon",
+      "cityPincode": "423203",
+      "contactPerson": "Farooq Shaikh",
+      "contactPhone": "9554433203",
+      "remarks": "Powerloom city — dust-proof enclosure required"
+    },
+    {
+      "storeName": "Kumar Hardware",
+      "address": "17, Station Road, Delha",
+      "city": "Gaya",
+      "cityPincode": "823001",
+      "contactPerson": "Ramesh Kumar",
+      "contactPhone": "9554433204",
+      "remarks": null
+    },
+    {
+      "storeName": "Surana Stores",
+      "address": "82, Nehru Chowk, Navi Peth",
+      "city": "Jalgaon",
+      "cityPincode": "425001",
+      "contactPerson": "Mahesh Surana",
+      "contactPhone": "9554433205",
+      "remarks": "Banana market belt — early morning access"
+    },
+    {
+      "storeName": "Mehta Enterprises",
+      "address": "35, Bapu Bazaar, Clock Tower",
+      "city": "Udaipur",
+      "cityPincode": "313001",
+      "contactPerson": "Dinesh Mehta",
+      "contactPhone": "9554433206",
+      "remarks": null
+    },
+    {
+      "storeName": "Nayak Agencies",
+      "address": "61, PJ Extension, SS Road",
+      "city": "Davanagere",
+      "cityPincode": "577002",
+      "contactPerson": "Basavaraj Nayak",
+      "contactPhone": "9554433207",
+      "remarks": "Cotton trade hub — busy Sept to Dec"
+    },
+    {
+      "storeName": "Nair Medicals",
+      "address": "28, Bank Road, SM Street",
+      "city": "Kozhikode",
+      "cityPincode": "673001",
+      "contactPerson": "Sunil Nair",
+      "contactPhone": "9554433208",
+      "remarks": null
+    },
+    {
+      "storeName": "Shende Digital",
+      "address": "74, Toshniwal Market, Civil Lines",
+      "city": "Akola",
+      "cityPincode": "444001",
+      "contactPerson": "Amit Shende",
+      "contactPhone": "9554433209",
+      "remarks": "Adjacent to bus stand — foot traffic high"
+    },
+    {
+      "storeName": "Reddy Mobiles",
+      "address": "46, TB Dam Road, Nehru Nagar",
+      "city": "Kurnool",
+      "cityPincode": "518001",
+      "contactPerson": "Nagarjuna Reddy",
+      "contactPhone": "9554433210",
+      "remarks": null
+    },
+    {
+      "storeName": "Choudhary Mart",
+      "address": "19, City Centre, Sector 4",
+      "city": "Bokaro",
+      "cityPincode": "827001",
+      "contactPerson": "Manoj Choudhary",
+      "contactPhone": "9445566301",
+      "remarks": "Steel plant township — limited Sunday access"
+    },
+    {
+      "storeName": "Naik Traders",
+      "address": "85, Fort Road, Cantonment",
+      "city": "Ballari",
+      "cityPincode": "583101",
+      "contactPerson": "Nagesh Naik",
+      "contactPhone": "9445566302",
+      "remarks": null
+    },
+    {
+      "storeName": "Singh Electronics",
+      "address": "42, Adalat Bazaar, Lower Mall",
+      "city": "Patiala",
+      "cityPincode": "147001",
+      "contactPerson": "Gurdeep Singh",
+      "contactPhone": "9445566303",
+      "remarks": "Royal city — high-end finish preferred"
+    },
+    {
+      "storeName": "Verma Fashion",
+      "address": "67, Bank More, Saraidhela",
+      "city": "Dhanbad",
+      "cityPincode": "826001",
+      "contactPerson": "Ashok Verma",
+      "contactPhone": "9445566304",
+      "remarks": null
+    },
+    {
+      "storeName": "Venkatesan Hardware",
+      "address": "31, Renigunta Road, Tirumala Bypass",
+      "city": "Tirupati",
+      "cityPincode": "517501",
+      "contactPerson": "Balaji Venkatesan",
+      "contactPhone": "9445566305",
+      "remarks": "Pilgrimage city — install before festive season"
+    },
+    {
+      "storeName": "Pakalapati Stores",
+      "address": "53, Hanamkonda, Kazipet Road",
+      "city": "Warangal",
+      "cityPincode": "506001",
+      "contactPerson": "Rajeshwar Pakalapati",
+      "contactPhone": "9445566306",
+      "remarks": null
+    },
+    {
+      "storeName": "Gosavi Enterprises",
+      "address": "88, Link Road, Shanti Park",
+      "city": "Mira Road",
+      "cityPincode": "401107",
+      "contactPerson": "Sudhir Gosavi",
+      "contactPhone": "9445566307",
+      "remarks": "Rapid growth suburb — new store opening"
+    },
+    {
+      "storeName": "Horo Medicals",
+      "address": "26, Udit Nagar, Steel Gate",
+      "city": "Rourkela",
+      "cityPincode": "769004",
+      "contactPerson": "Jiten Horo",
+      "contactPhone": "9445566308",
+      "remarks": null
+    },
+    {
+      "storeName": "Prasad Agencies",
+      "address": "74, Mithanpura, Juran Chapra",
+      "city": "Muzaffarpur",
+      "cityPincode": "842001",
+      "contactPerson": "Vijay Prasad",
+      "contactPhone": "9445566309",
+      "remarks": "Litchi belt — summer peak season"
+    },
+    {
+      "storeName": "Thakur Digital",
+      "address": "15, Mall Road, Lakkar Bazaar",
+      "city": "Shimla",
+      "cityPincode": "171001",
+      "contactPerson": "Ranbir Thakur",
+      "contactPhone": "9445566310",
+      "remarks": "Hill station — no heavy machinery, hand installation only"
+    },
+    {
+      "storeName": "Verma Garments",
+      "address": "88, Karol Bagh, Pusa Road",
+      "city": "New Delhi",
+      "cityPincode": "110001",
+      "contactPerson": "Sunil Verma",
+      "contactPhone": "7766554401",
+      "remarks": "Prime market area — double-sided board"
+    },
+    {
+      "storeName": "Iyer Jewellers",
+      "address": "32, Dadar West, Gokhale Road",
+      "city": "Mumbai",
+      "cityPincode": "400050",
+      "contactPerson": "Ravi Iyer",
+      "contactPhone": "7766554402",
+      "remarks": null
+    },
+    {
+      "storeName": "Hegde Pharmacy",
+      "address": "11, Jayanagar 4th Block, 11th Main",
+      "city": "Bangalore",
+      "cityPincode": "560001",
+      "contactPerson": "Mohan Hegde",
+      "contactPhone": "7766554403",
+      "remarks": "Corner unit — two-sided visibility"
+    },
+    {
+      "storeName": "Venkatesh Textiles",
+      "address": "54, Usman Road, T. Nagar",
+      "city": "Chennai",
+      "cityPincode": "600017",
+      "contactPerson": "Ravi Venkatesh",
+      "contactPhone": "7766554404",
+      "remarks": null
+    },
+    {
+      "storeName": "Srinivas Opticals",
+      "address": "77, Begumpet, SD Road",
+      "city": "Hyderabad",
+      "cityPincode": "500033",
+      "contactPerson": "Ajay Srinivas",
+      "contactPhone": "7766554405",
+      "remarks": "Eyewear store — bright LED preferred"
+    },
+    {
+      "storeName": "Sathe Bakery",
+      "address": "23, Laxmi Road, Narayan Peth",
+      "city": "Pune",
+      "cityPincode": "411005",
+      "contactPerson": "Prasad Sathe",
+      "contactPhone": "7766554406",
+      "remarks": null
+    },
+    {
+      "storeName": "Chatterjee Stationers",
+      "address": "18, College Street, Shyambazar",
+      "city": "Kolkata",
+      "cityPincode": "700016",
+      "contactPerson": "Arnab Chatterjee",
+      "contactPhone": "7766554407",
+      "remarks": "Book market area — high student traffic"
+    },
+    {
+      "storeName": "Kothari Supermarket",
+      "address": "42, Maninagar, Rambaug",
+      "city": "Ahmedabad",
+      "cityPincode": "380009",
+      "contactPerson": "Kiran Kothari",
+      "contactPhone": "7766554408",
+      "remarks": null
+    },
+    {
+      "storeName": "Sharma Jewellers",
+      "address": "9, Johari Bazaar, Tripolia Gate",
+      "city": "Jaipur",
+      "cityPincode": "302001",
+      "contactPerson": "Neeraj Sharma",
+      "contactPhone": "7766554409",
+      "remarks": "Jewellery market — premium finish required"
+    },
+    {
+      "storeName": "Bajpai Garments",
+      "address": "67, Aminabad, Akbari Gate",
+      "city": "Lucknow",
+      "cityPincode": "226001",
+      "contactPerson": "Rajiv Bajpai",
+      "contactPhone": "7766554410",
+      "remarks": null
+    },
+    {
+      "storeName": "Kapadia Textiles",
+      "address": "38, Textile Market, Salabatpura",
+      "city": "Surat",
+      "cityPincode": "395009",
+      "contactPerson": "Bharat Kapadia",
+      "contactPhone": "8877665501",
+      "remarks": "Textile hub — large fascia board needed"
+    },
+    {
+      "storeName": "Sahu Auto Parts",
+      "address": "51, Gwaltoli, Kanpur Road",
+      "city": "Kanpur",
+      "cityPincode": "208001",
+      "contactPerson": "Dinesh Sahu",
+      "contactPhone": "8877665502",
+      "remarks": null
+    },
+    {
+      "storeName": "Bawane Pharmacy",
+      "address": "24, Dharampeth, Khamla Road",
+      "city": "Nagpur",
+      "cityPincode": "440012",
+      "contactPerson": "Nilesh Bawane",
+      "contactPhone": "8877665503",
+      "remarks": "Medical store — night-lit board preferred"
+    },
+    {
+      "storeName": "Tomar Electronics",
+      "address": "16, Vijay Nagar, AB Road",
+      "city": "Indore",
+      "cityPincode": "452001",
+      "contactPerson": "Vikas Tomar",
+      "contactPhone": "8877665504",
+      "remarks": null
+    },
+    {
+      "storeName": "Sawant Bakery",
+      "address": "59, Majiwada, Teen Hath Naka",
+      "city": "Thane",
+      "cityPincode": "400602",
+      "contactPerson": "Ganesh Sawant",
+      "contactPhone": "8877665505",
+      "remarks": "Ground floor bakery — side-wall flex"
+    },
+    {
+      "storeName": "Dubey Opticals",
+      "address": "43, Hamidia Road, Peer Gate",
+      "city": "Bhopal",
+      "cityPincode": "462001",
+      "contactPerson": "Sanjay Dubey",
+      "contactPhone": "8877665506",
+      "remarks": null
+    },
+    {
+      "storeName": "Murthy Supermarket",
+      "address": "31, Dwaraka Nagar, Main Road",
+      "city": "Visakhapatnam",
+      "cityPincode": "530017",
+      "contactPerson": "Ravi Murthy",
+      "contactPhone": "8877665507",
+      "remarks": "Supermarket — full-width canopy board"
+    },
+    {
+      "storeName": "Shinde Garments",
+      "address": "72, Bhosari, Old Mumbai Pune Highway",
+      "city": "Pimpri-Chinchwad",
+      "cityPincode": "411017",
+      "contactPerson": "Vijay Shinde",
+      "contactPhone": "8877665508",
+      "remarks": null
+    },
+    {
+      "storeName": "Dubey Stationers",
+      "address": "14, Fraser Road, Patna Junction",
+      "city": "Patna",
+      "cityPincode": "800001",
+      "contactPerson": "Anil Dubey",
+      "contactPhone": "8877665509",
+      "remarks": "Near railway station — high footfall"
+    },
+    {
+      "storeName": "Trivedi Jewellers",
+      "address": "37, Alkapuri, Productivity Road",
+      "city": "Vadodara",
+      "cityPincode": "390005",
+      "contactPerson": "Nisha Trivedi",
+      "contactPhone": "8877665510",
+      "remarks": null
+    },
+    {
+      "storeName": "Gupta Auto Parts",
+      "address": "26, Lal Kuan, GT Road",
+      "city": "Ghaziabad",
+      "cityPincode": "201001",
+      "contactPerson": "Manoj Gupta",
+      "contactPhone": "9900112201",
+      "remarks": "Auto market — workshop nearby"
+    },
+    {
+      "storeName": "Bhatia Textiles",
+      "address": "83, Gill Road, Dhandari Khurd",
+      "city": "Ludhiana",
+      "cityPincode": "141001",
+      "contactPerson": "Harish Bhatia",
+      "contactPhone": "9900112202",
+      "remarks": null
+    },
+    {
+      "storeName": "Yadav Supermarket",
+      "address": "19, Sanjay Place, Sector 1",
+      "city": "Agra",
+      "cityPincode": "282001",
+      "contactPerson": "Pramod Yadav",
+      "contactPhone": "9900112203",
+      "remarks": "Tourist city — multilingual signage preferred"
+    },
+    {
+      "storeName": "Jadhav Pharmacy",
+      "address": "46, Mahatma Nagar, Pathardi Phata",
+      "city": "Nashik",
+      "cityPincode": "422005",
+      "contactPerson": "Sachin Jadhav",
+      "contactPhone": "9900112204",
+      "remarks": null
+    },
+    {
+      "storeName": "Malik Garments",
+      "address": "61, Old Faridabad, Sector 16",
+      "city": "Faridabad",
+      "cityPincode": "121007",
+      "contactPerson": "Imran Malik",
+      "contactPhone": "9900112205",
+      "remarks": "Large ground floor unit"
+    },
+    {
+      "storeName": "Tyagi Jewellers",
+      "address": "28, Hapur Road, Ghanta Ghar",
+      "city": "Meerut",
+      "cityPincode": "250001",
+      "contactPerson": "Sanjeev Tyagi",
+      "contactPhone": "9900112206",
+      "remarks": null
+    },
+    {
+      "storeName": "Mehta Opticals",
+      "address": "55, Gondal Road, Aji Industrial Area",
+      "city": "Rajkot",
+      "cityPincode": "360001",
+      "contactPerson": "Paresh Mehta",
+      "contactPhone": "9900112207",
+      "remarks": "Well-lit showroom — backlit board preferred"
+    },
+    {
+      "storeName": "Tiwari Bakery",
+      "address": "17, Assi Ghat, Ravindrapuri",
+      "city": "Varanasi",
+      "cityPincode": "221001",
+      "contactPerson": "Rajeev Tiwari",
+      "contactPhone": "9900112208",
+      "remarks": null
+    },
+    {
+      "storeName": "Wani Electronics",
+      "address": "34, Regal Chowk, Polo View",
+      "city": "Srinagar",
+      "cityPincode": "190001",
+      "contactPerson": "Irfan Wani",
+      "contactPhone": "9900112209",
+      "remarks": "Cold climate — waterproof material mandatory"
+    },
+    {
+      "storeName": "Sethi Textiles",
+      "address": "71, Queens Road, GT Road",
+      "city": "Amritsar",
+      "cityPincode": "143001",
+      "contactPerson": "Raman Sethi",
+      "contactPhone": "9900112210",
+      "remarks": null
+    },
+    {
+      "storeName": "Pandey Supermarket",
+      "address": "43, Civil Lines, Thornhill Road",
+      "city": "Prayagraj",
+      "cityPincode": "211001",
+      "contactPerson": "Girish Pandey",
+      "contactPhone": "7788990011",
+      "remarks": "Large supermarket — full facade branding"
+    },
+    {
+      "storeName": "Mahto Auto Parts",
+      "address": "26, Ratu Road, Harmu Housing Colony",
+      "city": "Ranchi",
+      "cityPincode": "834001",
+      "contactPerson": "Ranjit Mahto",
+      "contactPhone": "7788990012",
+      "remarks": null
+    },
+    {
+      "storeName": "Mondal Garments",
+      "address": "58, Belur Road, Liluah",
+      "city": "Howrah",
+      "cityPincode": "711102",
+      "contactPerson": "Tapan Mondal",
+      "contactPhone": "7788990013",
+      "remarks": "Garment hub — multiple boards needed"
+    },
+    {
+      "storeName": "Krishnamurthy Pharmacy",
+      "address": "35, Gandhipuram, Cross Cut Road",
+      "city": "Coimbatore",
+      "cityPincode": "641002",
+      "contactPerson": "Suresh Krishnamurthy",
+      "contactPhone": "7788990014",
+      "remarks": null
+    },
+    {
+      "storeName": "Rao Stationers",
+      "address": "67, MG Road, One Town",
+      "city": "Vijayawada",
+      "cityPincode": "520003",
+      "contactPerson": "Chakradhara Rao",
+      "contactPhone": "7788990015",
+      "remarks": "Education hub — stationery store"
+    },
+    {
+      "storeName": "Bhati Jewellers",
+      "address": "12, Siwanchi Gate, Nai Sarak",
+      "city": "Jodhpur",
+      "cityPincode": "342001",
+      "contactPerson": "Vikram Bhati",
+      "contactPhone": "7788990016",
+      "remarks": null
+    },
+    {
+      "storeName": "Pandian Opticals",
+      "address": "48, Meenakshi Koil Street, South Masi Street",
+      "city": "Madurai",
+      "cityPincode": "625020",
+      "contactPerson": "Murugan Pandian",
+      "contactPhone": "7788990017",
+      "remarks": "Temple city — illuminated board preferred"
+    },
+    {
+      "storeName": "Chandrakar Textiles",
+      "address": "33, Pandri, Link Road",
+      "city": "Raipur",
+      "cityPincode": "492007",
+      "contactPerson": "Yogesh Chandrakar",
+      "contactPhone": "7788990018",
+      "remarks": null
+    },
+    {
+      "storeName": "Gupta Bakery",
+      "address": "56, Talwandi, Shopping Centre",
+      "city": "Kota",
+      "cityPincode": "324009",
+      "contactPerson": "Sushil Gupta",
+      "contactPhone": "7788990019",
+      "remarks": "Coaching hub — high student footfall"
+    },
+    {
+      "storeName": "Grewal Supermarket",
+      "address": "21, Sector 22, Shopping Complex",
+      "city": "Chandigarh",
+      "cityPincode": "160017",
+      "contactPerson": "Jaswinder Grewal",
+      "contactPhone": "7788990020",
+      "remarks": null
+    },
+    {
+      "storeName": "Kalita Pharmacy",
+      "address": "44, Fancy Bazaar, Cotton College Road",
+      "city": "Guwahati",
+      "cityPincode": "781005",
+      "contactPerson": "Pranab Kalita",
+      "contactPhone": "8899223301",
+      "remarks": "Rainy city — waterproof installation"
+    },
+    {
+      "storeName": "Jadhav Electronics",
+      "address": "77, Vijapur Road, Hutatma Chowk",
+      "city": "Solapur",
+      "cityPincode": "413001",
+      "contactPerson": "Anil Jadhav",
+      "contactPhone": "8899223302",
+      "remarks": null
+    },
+    {
+      "storeName": "Kulkarni Auto Parts",
+      "address": "29, Vidyanagar, Koppikar Road",
+      "city": "Hubballi",
+      "cityPincode": "580020",
+      "contactPerson": "Santosh Kulkarni",
+      "contactPhone": "8899223303",
+      "remarks": "Auto market area"
+    },
+    {
+      "storeName": "Palaniswamy Garments",
+      "address": "53, Chinthamani, Kamarajar Road",
+      "city": "Tiruchirappalli",
+      "cityPincode": "620006",
+      "contactPerson": "Kumaran Palaniswamy",
+      "contactPhone": "8899223304",
+      "remarks": null
+    },
+    {
+      "storeName": "Agarwal Textiles",
+      "address": "16, Civil Lines, Rampur Road",
+      "city": "Bareilly",
+      "cityPincode": "243001",
+      "contactPerson": "Sanjay Agarwal",
+      "contactPhone": "8899223305",
+      "remarks": "Textile market — wide storefront"
+    },
+    {
+      "storeName": "Srinivasa Jewellers",
+      "address": "39, Sayyaji Rao Road, Agrahara",
+      "city": "Mysuru",
+      "cityPincode": "570001",
+      "contactPerson": "Prasanna Srinivasa",
+      "contactPhone": "8899223306",
+      "remarks": null
+    },
+    {
+      "storeName": "Palanisamy Opticals",
+      "address": "62, Kumaran Road, Avinashi Road Junction",
+      "city": "Tiruppur",
+      "cityPincode": "641601",
+      "contactPerson": "Selvam Palanisamy",
+      "contactPhone": "8899223307",
+      "remarks": "Busy junction — high visibility spot"
+    },
+    {
+      "storeName": "Kapoor Bakery",
+      "address": "18, Sector 14, Old DLF Colony",
+      "city": "Gurugram",
+      "cityPincode": "122002",
+      "contactPerson": "Rohit Kapoor",
+      "contactPhone": "8899223308",
+      "remarks": null
+    },
+    {
+      "storeName": "Hasan Supermarket",
+      "address": "74, Marris Road, Ramghat Road",
+      "city": "Aligarh",
+      "cityPincode": "202001",
+      "contactPerson": "Arif Hasan",
+      "contactPhone": "8899223309",
+      "remarks": "University town — student footfall"
+    },
+    {
+      "storeName": "Dhaliwal Pharmacy",
+      "address": "37, Nakodar Road, Guru Nanak Colony",
+      "city": "Jalandhar",
+      "cityPincode": "144001",
+      "contactPerson": "Kulwinder Dhaliwal",
+      "contactPhone": "8899223310",
+      "remarks": null
+    },
+    {
+      "storeName": "Pradhan Stationers",
+      "address": "52, Saheed Nagar, Bhubaneswar",
+      "city": "Bhubaneswar",
+      "cityPincode": "751009",
+      "contactPerson": "Bijay Pradhan",
+      "contactPhone": "9911334401",
+      "remarks": "IT hub area — modern office stationery"
+    },
+    {
+      "storeName": "Kannan Auto Parts",
+      "address": "23, Junction Main Road, Shevapet",
+      "city": "Salem",
+      "cityPincode": "636007",
+      "contactPerson": "Rajesh Kannan",
+      "contactPhone": "9911334402",
+      "remarks": null
+    },
+    {
+      "storeName": "Saini Garments",
+      "address": "68, Civil Lines, Delhi Road",
+      "city": "Moradabad",
+      "cityPincode": "244001",
+      "contactPerson": "Rajendra Saini",
+      "contactPhone": "9911334403",
+      "remarks": "Brass city — traditional market"
+    },
+    {
+      "storeName": "Qureshi Textiles",
+      "address": "41, Power House Road, Shanti Nagar",
+      "city": "Bhiwandi",
+      "cityPincode": "421302",
+      "contactPerson": "Farooque Qureshi",
+      "contactPhone": "9911334404",
+      "remarks": null
+    },
+    {
+      "storeName": "Ansari Jewellers",
+      "address": "14, Court Road, Gandhi Colony",
+      "city": "Saharanpur",
+      "cityPincode": "247001",
+      "contactPerson": "Rashid Ansari",
+      "contactPhone": "9911334405",
+      "remarks": "Wood carving city — traditional design preferred"
+    },
+    {
+      "storeName": "Reddy Opticals",
+      "address": "57, Brodipet, Lakshmipuram",
+      "city": "Guntur",
+      "cityPincode": "522002",
+      "contactPerson": "Venkata Reddy",
+      "contactPhone": "9911334406",
+      "remarks": null
+    },
+    {
+      "storeName": "Choudhary Bakery",
+      "address": "31, Rani Bazar, Station Road",
+      "city": "Bikaner",
+      "cityPincode": "334001",
+      "contactPerson": "Suresh Choudhary",
+      "contactPhone": "9911334407",
+      "remarks": "Heritage city — rustic finish preferred"
+    },
+    {
+      "storeName": "Deshmukh Electronics",
+      "address": "76, Jaistambh Chowk, Rajapeth",
+      "city": "Amravati",
+      "cityPincode": "444601",
+      "contactPerson": "Prashant Deshmukh",
+      "contactPhone": "9911334408",
+      "remarks": null
+    },
+    {
+      "storeName": "Sharma Supermarket",
+      "address": "22, Sector 62, Noida Electronic City",
+      "city": "Noida",
+      "cityPincode": "201301",
+      "contactPerson": "Vikash Sharma",
+      "contactPhone": "9911334409",
+      "remarks": "IT corridor — modern branding needed"
+    },
+    {
+      "storeName": "Singh Pharmacy",
+      "address": "45, Bistupur, Q Road",
+      "city": "Jamshedpur",
+      "cityPincode": "831001",
+      "contactPerson": "Rajendra Singh",
+      "contactPhone": "9911334410",
+      "remarks": null
+    },
+    {
+      "storeName": "Yadav Stationers",
+      "address": "18, Sector 1, Bhilai Nagar",
+      "city": "Bhilai",
+      "cityPincode": "490001",
+      "contactPerson": "Suresh Yadav",
+      "contactPhone": "7722334401",
+      "remarks": "Steel township — industrial design"
+    },
+    {
+      "storeName": "Nayak Auto Parts",
+      "address": "63, College Square, Cantonment Road",
+      "city": "Cuttack",
+      "cityPincode": "753001",
+      "contactPerson": "Bidyut Nayak",
+      "contactPhone": "7722334402",
+      "remarks": null
+    },
+    {
+      "storeName": "Gupta Garments",
+      "address": "36, Glass Market, Sadar",
+      "city": "Firozabad",
+      "cityPincode": "283203",
+      "contactPerson": "Pawan Gupta",
+      "contactPhone": "7722334403",
+      "remarks": "Bangle city — festive season peak"
+    },
+    {
+      "storeName": "Menon Jewellers",
+      "address": "79, MG Road, Ravipuram",
+      "city": "Kochi",
+      "cityPincode": "682011",
+      "contactPerson": "Rajan Menon",
+      "contactPhone": "7722334404",
+      "remarks": null
+    },
+    {
+      "storeName": "Joshi Opticals",
+      "address": "24, Waghawadi Road, Amba Chowk",
+      "city": "Bhavnagar",
+      "cityPincode": "364001",
+      "contactPerson": "Chirag Joshi",
+      "contactPhone": "7722334405",
+      "remarks": "Coastal city — marine-grade finish"
+    },
+    {
+      "storeName": "Bisht Bakery",
+      "address": "51, Rajpur Road, Jakhan",
+      "city": "Dehradun",
+      "cityPincode": "248001",
+      "contactPerson": "Deepak Bisht",
+      "contactPhone": "7722334406",
+      "remarks": null
+    },
+    {
+      "storeName": "Ghosh Textiles",
+      "address": "88, City Centre, Benachity",
+      "city": "Durgapur",
+      "cityPincode": "713213",
+      "contactPerson": "Souvik Ghosh",
+      "contactPhone": "7722334407",
+      "remarks": "Industrial zone — heavy-duty board"
+    },
+    {
+      "storeName": "Roy Electronics",
+      "address": "27, GT Road, Asansol Court Area",
+      "city": "Asansol",
+      "cityPincode": "713301",
+      "contactPerson": "Suman Roy",
+      "contactPhone": "7722334408",
+      "remarks": null
+    },
+    {
+      "storeName": "Shinde Supermarket",
+      "address": "64, Shivaji Nagar, Vazirabad",
+      "city": "Nanded",
+      "cityPincode": "431601",
+      "contactPerson": "Arun Shinde",
+      "contactPhone": "7722334409",
+      "remarks": "Pilgrim route — seasonal surge"
+    },
+    {
+      "storeName": "More Pharmacy",
+      "address": "39, Mahadwar Road, Shahupuri",
+      "city": "Kolhapur",
+      "cityPincode": "416008",
+      "contactPerson": "Ganesh More",
+      "contactPhone": "7722334410",
+      "remarks": null
+    },
+    {
+      "storeName": "Chishti Stationers",
+      "address": "16, Nala Bazaar, Dargah Road",
+      "city": "Ajmer",
+      "cityPincode": "305001",
+      "contactPerson": "Farhan Chishti",
+      "contactPhone": "8833445501",
+      "remarks": "Dargah vicinity — devotional footfall"
+    },
+    {
+      "storeName": "Patil Auto Parts",
+      "address": "73, Station Road, Super Market Area",
+      "city": "Kalaburagi",
+      "cityPincode": "585101",
+      "contactPerson": "Shivraj Patil",
+      "contactPhone": "8833445502",
+      "remarks": null
+    },
+    {
+      "storeName": "Gupta Garments",
+      "address": "42, Sipri Bazaar, Lashkar",
+      "city": "Jhansi",
+      "cityPincode": "284001",
+      "contactPerson": "Mohan Gupta",
+      "contactPhone": "8833445503",
+      "remarks": "Historical city — heritage look preferred"
+    },
+    {
+      "storeName": "Joshi Textiles",
+      "address": "85, Freeganj, Tower Chowk",
+      "city": "Ujjain",
+      "cityPincode": "456001",
+      "contactPerson": "Ramesh Joshi",
+      "contactPhone": "8833445504",
+      "remarks": null
+    },
+    {
+      "storeName": "Sarkar Jewellers",
+      "address": "31, Bidhan Market, Hill Cart Road",
+      "city": "Siliguri",
+      "cityPincode": "734001",
+      "contactPerson": "Dilip Sarkar",
+      "contactPhone": "8833445505",
+      "remarks": "North Bengal hub — high footfall"
+    },
+    {
+      "storeName": "Chawla Opticals",
+      "address": "54, Ulhas Nagar Camp 3, Central Avenue",
+      "city": "Ulhasnagar",
+      "cityPincode": "421003",
+      "contactPerson": "Naresh Chawla",
+      "contactPhone": "8833445506",
+      "remarks": null
+    },
+    {
+      "storeName": "Sharma Bakery",
+      "address": "67, Raghunath Bazaar, Jewel Chowk",
+      "city": "Jammu",
+      "cityPincode": "180001",
+      "contactPerson": "Anil Sharma",
+      "contactPhone": "8833445507",
+      "remarks": "Winter city — heated display recommended"
+    },
+    {
+      "storeName": "Patil Electronics",
+      "address": "22, Sangli Miraj Road, Vishrambag",
+      "city": "Sangli",
+      "cityPincode": "416416",
+      "contactPerson": "Dilip Patil",
+      "contactPhone": "8833445508",
+      "remarks": null
+    },
+    {
+      "storeName": "Alva Supermarket",
+      "address": "48, Bunts Hostel Road, Kodialbail",
+      "city": "Mangaluru",
+      "cityPincode": "575001",
+      "contactPerson": "Praveen Alva",
+      "contactPhone": "8833445509",
+      "remarks": "Coastal supermarket — corrosion-resistant board"
+    },
+    {
+      "storeName": "Selvakumar Pharmacy",
+      "address": "73, Brough Road, Veerappanchatram",
+      "city": "Erode",
+      "cityPincode": "638001",
+      "contactPerson": "Arjun Selvakumar",
+      "contactPhone": "8833445510",
+      "remarks": null
+    },
+    {
+      "storeName": "Desai Stationers",
+      "address": "35, College Road, Tilakwadi",
+      "city": "Belagavi",
+      "cityPincode": "590001",
+      "contactPerson": "Pramod Desai",
+      "contactPhone": "9944556601",
+      "remarks": "College area — education supplies"
+    },
+    {
+      "storeName": "Shanmugam Auto Parts",
+      "address": "58, Palayamkottai Road, Vannarpettai",
+      "city": "Tirunelveli",
+      "cityPincode": "627011",
+      "contactPerson": "Ravi Shanmugam",
+      "contactPhone": "9944556602",
+      "remarks": null
+    },
+    {
+      "storeName": "Khan Garments",
+      "address": "21, Malegaon Camp, Camp Road",
+      "city": "Malegaon",
+      "cityPincode": "423203",
+      "contactPerson": "Iqbal Khan",
+      "contactPhone": "9944556603",
+      "remarks": "Powerloom district — factory-adjacent"
+    },
+    {
+      "storeName": "Prasad Textiles",
+      "address": "66, Station Road, Gaya Junction",
+      "city": "Gaya",
+      "cityPincode": "823001",
+      "contactPerson": "Ravi Prasad",
+      "contactPhone": "9944556604",
+      "remarks": null
+    },
+    {
+      "storeName": "Agrawal Jewellers",
+      "address": "43, Nehru Road, Navi Peth",
+      "city": "Jalgaon",
+      "cityPincode": "425001",
+      "contactPerson": "Suresh Agrawal",
+      "contactPhone": "9944556605",
+      "remarks": "Gold market area — premium board"
+    },
+    {
+      "storeName": "Rajput Opticals",
+      "address": "17, Surajpol Bazaar, Lake Palace Road",
+      "city": "Udaipur",
+      "cityPincode": "313001",
+      "contactPerson": "Mahendra Rajput",
+      "contactPhone": "9944556606",
+      "remarks": null
+    },
+    {
+      "storeName": "Hiremath Bakery",
+      "address": "79, PJ Extension, 8th Main",
+      "city": "Davanagere",
+      "cityPincode": "577002",
+      "contactPerson": "Basappa Hiremath",
+      "contactPhone": "9944556607",
+      "remarks": "Cotton city — busy during harvest season"
+    },
+    {
+      "storeName": "Kutty Electronics",
+      "address": "34, Mavoor Road, Palayam",
+      "city": "Kozhikode",
+      "cityPincode": "673001",
+      "contactPerson": "Rajan Kutty",
+      "contactPhone": "9944556608",
+      "remarks": null
+    },
+    {
+      "storeName": "Wankhede Supermarket",
+      "address": "61, MG Road, Civil Lines",
+      "city": "Akola",
+      "cityPincode": "444001",
+      "contactPerson": "Nilesh Wankhede",
+      "contactPhone": "9944556609",
+      "remarks": "Cotton market town — seasonal peaks"
+    },
+    {
+      "storeName": "Rao Pharmacy",
+      "address": "26, Bellary Road, Srinivasa Nagar",
+      "city": "Kurnool",
+      "cityPincode": "518001",
+      "contactPerson": "Srinivasulu Rao",
+      "contactPhone": "9944556610",
+      "remarks": null
+    },
+    {
+      "storeName": "Kumar Stationers",
+      "address": "48, City Centre, Sector 4 Market",
+      "city": "Bokaro",
+      "cityPincode": "827001",
+      "contactPerson": "Pankaj Kumar",
+      "contactPhone": "7755667701",
+      "remarks": "Steel city — engineering college nearby"
+    },
+    {
+      "storeName": "Lingappa Auto Parts",
+      "address": "83, Hospet Road, Cantonment Area",
+      "city": "Ballari",
+      "cityPincode": "583101",
+      "contactPerson": "Ravi Lingappa",
+      "contactPhone": "7755667702",
+      "remarks": null
+    },
+    {
+      "storeName": "Sandhu Garments",
+      "address": "27, Leela Bhawan, Patiala Cantt",
+      "city": "Patiala",
+      "cityPincode": "147001",
+      "contactPerson": "Amarjit Sandhu",
+      "contactPhone": "7755667703",
+      "remarks": "Heritage city — royal blue preferred"
+    },
+    {
+      "storeName": "Mishra Textiles",
+      "address": "64, Bank More, Hirapur",
+      "city": "Dhanbad",
+      "cityPincode": "826001",
+      "contactPerson": "Suresh Mishra",
+      "contactPhone": "7755667704",
+      "remarks": null
+    },
+    {
+      "storeName": "Naidu Jewellers",
+      "address": "31, Renigunta Road, Alipiri",
+      "city": "Tirupati",
+      "cityPincode": "517501",
+      "contactPerson": "Suresh Naidu",
+      "contactPhone": "7755667705",
+      "remarks": "Temple town — gold jewellery market"
+    },
+    {
+      "storeName": "Rao Opticals",
+      "address": "74, Nakkalagutta, Hanumakonda",
+      "city": "Warangal",
+      "cityPincode": "506001",
+      "contactPerson": "Srinivas Rao",
+      "contactPhone": "7755667706",
+      "remarks": null
+    },
+    {
+      "storeName": "Patel Bakery",
+      "address": "19, Shanti Park, Sector 6",
+      "city": "Mira Road",
+      "cityPincode": "401107",
+      "contactPerson": "Hardik Patel",
+      "contactPhone": "7755667707",
+      "remarks": "New suburb — growing residential area"
+    },
+    {
+      "storeName": "Nayak Electronics",
+      "address": "56, Udit Nagar, Panposh Road",
+      "city": "Rourkela",
+      "cityPincode": "769004",
+      "contactPerson": "Rajesh Nayak",
+      "contactPhone": "7755667708",
+      "remarks": null
+    },
+    {
+      "storeName": "Jha Supermarket",
+      "address": "23, Mithanpura, Akhara Ghat Road",
+      "city": "Muzaffarpur",
+      "cityPincode": "842001",
+      "contactPerson": "Santosh Jha",
+      "contactPhone": "7755667709",
+      "remarks": "Mango belt — peak in summer"
+    },
+    {
+      "storeName": "Verma Pharmacy",
+      "address": "46, Lower Bazaar, Sanjauli Chowk",
+      "city": "Shimla",
+      "cityPincode": "171001",
+      "contactPerson": "Ajay Verma",
+      "contactPhone": "7755667710",
+      "remarks": "Hill station — no heavy vehicle access"
+    },
+    {
+      "storeName": "Yadav Electronics",
+      "address": "33, Golghar, Civil Lines",
+      "city": "Gorakhpur",
+      "cityPincode": "273001",
+      "contactPerson": "Santosh Yadav",
+      "contactPhone": "8866778801",
+      "remarks": "Border district — high traffic area"
+    },
+    {
+      "storeName": "Sharma Dairy",
+      "address": "17, Holi Gate, Chowk Bazaar",
+      "city": "Mathura",
+      "cityPincode": "281001",
+      "contactPerson": "Gopal Sharma",
+      "contactPhone": "8866778802",
+      "remarks": "Pilgrim city — deity-themed branding"
+    },
+    {
+      "storeName": "Puri Stores",
+      "address": "52, Har Ki Pauri, Upper Road",
+      "city": "Haridwar",
+      "cityPincode": "249401",
+      "contactPerson": "Ramesh Puri",
+      "contactPhone": "8866778803",
+      "remarks": "Holy city — saffron-themed preferred"
+    },
+    {
+      "storeName": "Bisht Traders",
+      "address": "28, Bhotia Parao, Nainital Road",
+      "city": "Haldwani",
+      "cityPincode": "263139",
+      "contactPerson": "Dinesh Bisht",
+      "contactPhone": "8866778804",
+      "remarks": null
+    },
+    {
+      "storeName": "Sinha Mobiles",
+      "address": "64, Adampur, TN Das Road",
+      "city": "Bhagalpur",
+      "cityPincode": "812001",
+      "contactPerson": "Rajesh Sinha",
+      "contactPhone": "8866778805",
+      "remarks": "Silk city — traditional market"
+    },
+    {
+      "storeName": "Jha Agencies",
+      "address": "41, Laheriasarai, Station Road",
+      "city": "Darbhanga",
+      "cityPincode": "846001",
+      "contactPerson": "Umesh Jha",
+      "contactPhone": "8866778806",
+      "remarks": null
+    },
+    {
+      "storeName": "Singh Enterprises",
+      "address": "18, Bhatta Bazar, Line Bazaar",
+      "city": "Purnia",
+      "cityPincode": "854301",
+      "contactPerson": "Mukesh Singh",
+      "contactPhone": "8866778807",
+      "remarks": "Border town — mixed market"
+    },
+    {
+      "storeName": "Dey Electronics",
+      "address": "75, Central Road, Tarapur",
+      "city": "Silchar",
+      "cityPincode": "788001",
+      "contactPerson": "Subrata Dey",
+      "contactPhone": "8866778808",
+      "remarks": null
+    },
+    {
+      "storeName": "Gogoi Traders",
+      "address": "32, AT Road, Lahowal",
+      "city": "Dibrugarh",
+      "cityPincode": "786001",
+      "contactPerson": "Pranjal Gogoi",
+      "contactPhone": "8866778809",
+      "remarks": "Tea capital — plantation area nearby"
+    },
+    {
+      "storeName": "Khongwir Stores",
+      "address": "21, Police Bazaar, Jail Road",
+      "city": "Shillong",
+      "cityPincode": "793001",
+      "contactPerson": "Bah Khongwir",
+      "contactPhone": "8866778810",
+      "remarks": null
+    },
+    {
+      "storeName": "Debbarma Mobiles",
+      "address": "48, HGB Road, Battala",
+      "city": "Agartala",
+      "cityPincode": "799001",
+      "contactPerson": "Sunil Debbarma",
+      "contactPhone": "9977889901",
+      "remarks": "Northeast gateway — tri-lingual board"
+    },
+    {
+      "storeName": "Laishram Agencies",
+      "address": "27, Thangal Bazaar, Paona Bazaar",
+      "city": "Imphal",
+      "cityPincode": "795001",
+      "contactPerson": "Ranjit Laishram",
+      "contactPhone": "9977889902",
+      "remarks": null
+    },
+    {
+      "storeName": "Fernandes Electronics",
+      "address": "14, MG Road, Panjim Market",
+      "city": "Panaji",
+      "cityPincode": "403001",
+      "contactPerson": "Carlos Fernandes",
+      "contactPhone": "9977889903",
+      "remarks": "Tourist city — bilingual board"
+    },
+    {
+      "storeName": "Verma Traders",
+      "address": "61, Mangla Chowk, Vyapar Vihar",
+      "city": "Bilaspur",
+      "cityPincode": "495001",
+      "contactPerson": "Rakesh Verma",
+      "contactPhone": "9977889904",
+      "remarks": null
+    },
+    {
+      "storeName": "Patel Mobiles",
+      "address": "38, Wright Town, Napier Town",
+      "city": "Jabalpur",
+      "cityPincode": "482001",
+      "contactPerson": "Suresh Patel",
+      "contactPhone": "9977889905",
+      "remarks": "Marble city — premium finish preferred"
+    },
+    {
+      "storeName": "Tomar Enterprises",
+      "address": "55, Lashkar, Jayendraganj",
+      "city": "Gwalior",
+      "cityPincode": "474001",
+      "contactPerson": "Virender Tomar",
+      "contactPhone": "9977889906",
+      "remarks": null
+    },
+    {
+      "storeName": "Tripathi Stores",
+      "address": "22, Umaria Road, Civil Lines",
+      "city": "Rewa",
+      "cityPincode": "486001",
+      "contactPerson": "Akhilesh Tripathi",
+      "contactPhone": "9977889907",
+      "remarks": "White tiger reserve area — eco branding"
+    },
+    {
+      "storeName": "Jain Electronics",
+      "address": "67, Makroniya, Proctor Road",
+      "city": "Sagar",
+      "cityPincode": "470001",
+      "contactPerson": "Piyush Jain",
+      "contactPhone": "9977889908",
+      "remarks": null
+    },
+    {
+      "storeName": "Varma Agencies",
+      "address": "43, Magunta Layout, Trunk Road",
+      "city": "Nellore",
+      "cityPincode": "524001",
+      "contactPerson": "Krishna Varma",
+      "contactPhone": "9977889909",
+      "remarks": "Aquaculture hub — humid environment"
+    },
+    {
+      "storeName": "Rao Traders",
+      "address": "76, Innespeta, Godavari Bund Road",
+      "city": "Rajahmundry",
+      "cityPincode": "533101",
+      "contactPerson": "Ramana Rao",
+      "contactPhone": "9977889910",
+      "remarks": null
+    },
+    {
+      "storeName": "Murthy Mobiles",
+      "address": "29, Main Road, Suryaraopeta",
+      "city": "Kakinada",
+      "cityPincode": "533001",
+      "contactPerson": "Satyam Murthy",
+      "contactPhone": "7711223301",
+      "remarks": "Port city — salt air, use marine-grade"
+    },
+    {
+      "storeName": "Reddy Enterprises",
+      "address": "54, Gandhi Nagar, Trunk Road",
+      "city": "Anantapur",
+      "cityPincode": "515001",
+      "contactPerson": "Suresh Reddy",
+      "contactPhone": "7711223302",
+      "remarks": null
+    },
+    {
+      "storeName": "Reddy Electronics",
+      "address": "37, Mukarampura, Collectors Colony",
+      "city": "Karimnagar",
+      "cityPincode": "505001",
+      "contactPerson": "Praveen Reddy",
+      "contactPhone": "7711223303",
+      "remarks": "Telangana hub — Telugu signage preferred"
+    },
+    {
+      "storeName": "Rao Agencies",
+      "address": "62, Balkonda Road, Nizamabad Town",
+      "city": "Nizamabad",
+      "cityPincode": "503001",
+      "contactPerson": "Suresh Rao",
+      "contactPhone": "7711223304",
+      "remarks": null
+    },
+    {
+      "storeName": "Patil Traders",
+      "address": "18, Station Road, Raichur Market",
+      "city": "Raichur",
+      "cityPincode": "584101",
+      "contactPerson": "Manjunath Patil",
+      "contactPhone": "7711223305",
+      "remarks": "Cotton and rice market — large boards"
+    },
+    {
+      "storeName": "Gowda Enterprises",
+      "address": "45, BH Road, Tumkur Town",
+      "city": "Tumkur",
+      "cityPincode": "572101",
+      "contactPerson": "Nagaraj Gowda",
+      "contactPhone": "7711223306",
+      "remarks": null
+    },
+    {
+      "storeName": "Hegde Stores",
+      "address": "71, Vinoba Nagar, Sagar Road",
+      "city": "Shivamogga",
+      "cityPincode": "577201",
+      "contactPerson": "Ramesh Hegde",
+      "contactPhone": "7711223307",
+      "remarks": "Malnad region — rain-resistant material"
+    },
+    {
+      "storeName": "Shenoy Mobiles",
+      "address": "33, Car Street, Ajjarkad",
+      "city": "Udupi",
+      "cityPincode": "576101",
+      "contactPerson": "Suresh Shenoy",
+      "contactPhone": "7711223308",
+      "remarks": null
+    },
+    {
+      "storeName": "Rajan Electronics",
+      "address": "56, MG Road, White Town",
+      "city": "Puducherry",
+      "cityPincode": "605001",
+      "contactPerson": "Anand Rajan",
+      "contactPhone": "7711223309",
+      "remarks": "French quarter — colonial aesthetic preferred"
+    },
+    {
+      "storeName": "Krishnan Agencies",
+      "address": "24, Katpadi Road, Sathuvachari",
+      "city": "Vellore",
+      "cityPincode": "632001",
+      "contactPerson": "Murugan Krishnan",
+      "contactPhone": "7711223310",
+      "remarks": null
+    },
+    {
+      "storeName": "Pillai Traders",
+      "address": "47, Bryant Nagar, Caldwell Road",
+      "city": "Thoothukudi",
+      "cityPincode": "628001",
+      "contactPerson": "Nadarajan Pillai",
+      "contactPhone": "8822334401",
+      "remarks": "Port city — industrial area nearby"
+    },
+    {
+      "storeName": "Natarajan Enterprises",
+      "address": "72, Big Street, South Main Street",
+      "city": "Thanjavur",
+      "cityPincode": "613001",
+      "contactPerson": "Karthik Natarajan",
+      "contactPhone": "8822334402",
+      "remarks": null
+    },
+    {
+      "storeName": "Murugesan Stores",
+      "address": "19, Batlagundu Road, Palani Road",
+      "city": "Dindigul",
+      "cityPincode": "624001",
+      "contactPerson": "Arumugam Murugesan",
+      "contactPhone": "8822334403",
+      "remarks": "Lock city — industrial branding"
+    },
+    {
+      "storeName": "Raj Mobiles",
+      "address": "38, Nagercoil Town, Court Road",
+      "city": "Nagercoil",
+      "cityPincode": "629001",
+      "contactPerson": "Selvakumar Raj",
+      "contactPhone": "8822334404",
+      "remarks": null
+    },
+    {
+      "storeName": "Patil Electronics",
+      "address": "55, Vashi Sector 17, Palm Beach Road",
+      "city": "Navi Mumbai",
+      "cityPincode": "400703",
+      "contactPerson": "Sanjay Patil",
+      "contactPhone": "8822334405",
+      "remarks": "Planned city — modern board preferred"
+    },
+    {
+      "storeName": "D'Souza Stores",
+      "address": "22, Vasai Road West, Station Road",
+      "city": "Vasai-Virar",
+      "cityPincode": "401202",
+      "contactPerson": "Alwyn D'Souza",
+      "contactPhone": "8822334406",
+      "remarks": null
+    },
+    {
+      "storeName": "Pawar Mobiles",
+      "address": "67, Nirala Bazaar, Aurangabad Station Road",
+      "city": "Aurangabad",
+      "cityPincode": "431001",
+      "contactPerson": "Suresh Pawar",
+      "contactPhone": "8822334407",
+      "remarks": "Ajanta-Ellora gateway — heritage design"
+    },
+    {
+      "storeName": "Desai Traders",
+      "address": "44, Main Road, Udgir Road",
+      "city": "Latur",
+      "cityPincode": "413512",
+      "contactPerson": "Pramod Desai",
+      "contactPhone": "8822334408",
+      "remarks": null
+    },
+    {
+      "storeName": "Patil Agencies",
+      "address": "31, Station Road, Nandurbar Naka",
+      "city": "Dhule",
+      "cityPincode": "424001",
+      "contactPerson": "Ravi Patil",
+      "contactPhone": "8822334409",
+      "remarks": "Tribal belt — simple bold design preferred"
+    },
+    {
+      "storeName": "Chaudhary Electronics",
+      "address": "58, Circular Road, Budhana Gate",
+      "city": "Muzaffarnagar",
+      "cityPincode": "251001",
+      "contactPerson": "Rajendra Chaudhary",
+      "contactPhone": "8822334410",
+      "remarks": null
+    },
+    {
+      "storeName": "Singh Stores",
+      "address": "25, Banda Road, Civil Lines",
+      "city": "Shahjahanpur",
+      "cityPincode": "242001",
+      "contactPerson": "Virendra Singh",
+      "contactPhone": "9933445501",
+      "remarks": "Rosewater city — floral branding preferred"
+    },
+    {
+      "storeName": "Sharma Traders",
+      "address": "43, Civil Lines, Haridwar Bypass",
+      "city": "Roorkee",
+      "cityPincode": "247667",
+      "contactPerson": "Praveen Sharma",
+      "contactPhone": "9933445502",
+      "remarks": null
+    },
+    {
+      "storeName": "Joshi Mobiles",
+      "address": "16, Transport Nagar, Sitarganj Road",
+      "city": "Rudrapur",
+      "cityPincode": "263153",
+      "contactPerson": "Mukesh Joshi",
+      "contactPhone": "9933445503",
+      "remarks": "Industrial town — factory workers area"
+    },
+    {
+      "storeName": "Sahu Enterprises",
+      "address": "69, Civic Centre, Nehru Nagar",
+      "city": "Durg",
+      "cityPincode": "491001",
+      "contactPerson": "Ramesh Sahu",
+      "contactPhone": "9933445504",
+      "remarks": null
+    },
+    {
+      "storeName": "Yadav Stores",
+      "address": "34, NTPC Township, Power House Road",
+      "city": "Korba",
+      "cityPincode": "495677",
+      "contactPerson": "Suresh Yadav",
+      "contactPhone": "9933445505",
+      "remarks": "Coal city — heavy-duty board required"
+    },
+    {
+      "storeName": "Reddy Traders",
+      "address": "57, Rajampet Road, Beside Bus Stand",
+      "city": "Kadapa",
+      "cityPincode": "516001",
+      "contactPerson": "Venkataramana Reddy",
+      "contactPhone": "9933445506",
+      "remarks": null
+    },
+    {
+      "storeName": "Prasad Electronics",
+      "address": "23, Wyra Road, Beside RTC Complex",
+      "city": "Khammam",
+      "cityPincode": "507001",
+      "contactPerson": "Srinivas Prasad",
+      "contactPhone": "9933445507",
+      "remarks": "Tribal district HQ — regional language board"
+    },
+    {
+      "storeName": "Gowda Agencies",
+      "address": "46, Mysore Road, Mandya Town",
+      "city": "Mandya",
+      "cityPincode": "571401",
+      "contactPerson": "Raju Gowda",
+      "contactPhone": "9933445508",
+      "remarks": null
+    },
+    {
+      "storeName": "Selvam Traders",
+      "address": "72, Grand Southern Trunk Road, Cuddalore Town",
+      "city": "Cuddalore",
+      "cityPincode": "607001",
+      "contactPerson": "Murugan Selvam",
+      "contactPhone": "9933445509",
+      "remarks": "Coastal industrial city — salt-proof material"
+    },
+    {
+      "storeName": "Raju Stores",
+      "address": "38, BM Road, Hassan Town",
+      "city": "Hassan",
+      "cityPincode": "573201",
+      "contactPerson": "Suresh Raju",
+      "contactPhone": "9933445510",
+      "remarks": null
+    }
+]

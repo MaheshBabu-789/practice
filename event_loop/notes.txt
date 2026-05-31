@@ -1,0 +1,22 @@
+macrotasks:
+
+setTimeout
+setInterval
+setImmediate
+i/o callbacks
+
+microtasks
+
+process.nextTick
+Promise (.then, .catch, .finally)
+queueMicrotask
+
+
+Node event loop phases:
+
+Timers (setTimeout, setInterval)0
+Pending Callbacks
+Idle/Prepare
+Poll (I/O callbacks)
+Check (setImmediate)
+Close Callbacks

@@ -1,0 +1,182 @@
+Listed directory project-task-management-hono
+Listed directory src
+Listed directory modules
+Listed directory auth
+Listed directory config
+Listed directory middlewares
+Listed directory utils
+Listed directory drizzle
+Listed directory scripts
+
+Now I have the complete picture. Here's a full breakdown:
+
+---
+
+## 📁 Root Level Files
+
+| File | What it is | Why you need it |
+|---|---|---|
+| `.env` | Environment variables (secrets) | Stores DB URL, JWT secret, port, SMTP credentials — never committed to Git |
+| `.gitignore` | Files Git should ignore | Prevents `.env`, `node_modules`, `dist` from being pushed to GitHub |
+| `package.json` | Project manifest | Lists all dependencies and npm scripts (`dev`, `build`) |
+| `tsconfig.json` | TypeScript configuration | Tells TypeScript how to compile your code (target ES version, paths, etc.) |
+| `drizzle.config.ts` | Drizzle ORM configuration | Points Drizzle to your schema and database for migrations |
+| `ca.pem` | SSL certificate | Required by Aiven PostgreSQL to establish a secure, encrypted DB connection |
+| `FRONTEND_GUIDE.md` | Documentation | Tells frontend developers how to use your APIs |
+
+---
+
+## 📁 `drizzle/` — Database Definition Layer
+> **What:** The source-of-truth for your database structure.
+> **Why:** Lets you define and version-control your database schema in TypeScript instead of writing raw SQL.
+
+| File | What it does |
+|---|---|
+| `schema.ts` | Defines all your tables (`users`, `projects`, `tasks`, `task_assignments`, etc.) with columns, types, and relationships |
+| `migrations/` | Auto-generated SQL files that Drizzle creates when you change `schema.ts` — these are run against the real DB |
+
+---
+
+## 📁 `scripts/` — Database Management Scripts
+> **What:** One-off utility scripts you run manually.
+> **Why:** Separate from the main app so they don't accidentally run in production.
+
+| File | What it does |
+|---|---|
+| `migrate.ts` | Reads the migration files from `drizzle/migrations/` and applies them to your live Aiven database |
+
+---
+
+## 📁 `src/` — The Entire Application
+
+---
+
+### 📄 `src/server.ts`
+> **The startup file.** Imports the Hono app and starts the HTTP server on a port. This is what Node.js actually runs.
+
+### 📄 `src/app.ts`
+> **The app wiring file.** Registers all routes, CORS middleware, and the global error handler. Think of it as the "main switchboard" of the app.
+
+---
+
+### 📁 `src/config/` — App Configuration
+> **What:** Loads and validates settings from `.env` before the app starts.
+> **Why:** If a required variable (like `DATABASE_URL`) is missing, the app should crash immediately with a clear message — not silently fail in production.
+
+| File | What it does |
+|---|---|
+| `env.ts` | Reads `.env` variables and exports them as typed constants |
+| `db.ts` | Creates the single shared Drizzle database connection used everywhere |
+
+---
+
+### 📁 `src/middlewares/` — Request Interceptors
+> **What:** Functions that run on every request *before* the controller handles it.
+> **Why:** Handle cross-cutting concerns (auth, roles, errors) in one place instead of repeating them in every route.
+
+| File | What it does |
+|---|---|
+| `auth.middleware.ts` | Verifies the JWT token on every protected request. Also checks if the user `isActive`. Blocks inactive users instantly. |
+| `role.middleware.ts` | Checks if the logged-in user has the required role (e.g., `ADMIN`). Used on specific routes. |
+| `error.middleware.ts` | The global safety net. Catches ALL errors thrown anywhere in the app and formats them into a clean JSON response (`422`, `404`, `500`, etc.) |
+
+---
+
+### 📁 `src/utils/` — Reusable Helper Functions
+> **What:** Small, focused utility functions used across many modules.
+> **Why:** Avoid repeating the same logic in every file. Write once, use everywhere.
+
+| File | What it does |
+|---|---|
+| `errors.ts` | Defines the `AppError` class. When you `throw new AppError("Not found", 404)`, the error middleware catches it cleanly. |
+| `jwt.ts` | Wraps JWT sign and verify functions. Used by auth service to create/validate tokens. |
+| `mail.service.ts` | Sends emails (OTP verification, password reset) via SMTP/Nodemailer. |
+| `pagination.ts` | Builds the standard `{ currentPage, totalPages, hasNextPage, ... }` pagination object used in all list responses. |
+| `response.ts` | A `successResponse()` helper. Ensures all successful API responses have the same `{ success: true, data: ... }` shape. |
+
+---
+
+### 📁 `src/modules/` — The Business Logic (Core of the App)
+> **What:** Each feature of the app lives in its own isolated module folder.
+> **Why:** "Separation of Concerns" — auth code doesn't know about tasks, task code doesn't know about auth. Easy to find, maintain, and scale.
+
+Every module follows the **same 4-file pattern:**
+
+```
+routes.ts  →  controller.ts  →  service.ts
+                                schema.ts  (validation)
+```
+
+---
+
+#### 📁 `modules/auth/`
+| File | What it does |
+|---|---|
+| `auth.schema.ts` | Valibot schemas for `register` and `login` input validation (email format, password length) |
+| `auth.controller.ts` | Reads the HTTP request, calls the service, returns the HTTP response |
+| `auth.service.ts` | All business logic: hash passwords, check email uniqueness, generate JWT tokens, send OTP emails |
+| `auth.routes.ts` | Maps URLs to controllers: `POST /register`, `POST /login`, `POST /verify-otp`, etc. |
+
+#### 📁 `modules/users/`
+| File | What it does |
+|---|---|
+| `user.schema.ts` | Valibot schema for updating user data |
+| `user.controller.ts` | HTTP layer: get users, update user, toggle active status |
+| `user.service.ts` | Business logic: fetch users list, update user record, toggle `isActive` flag |
+| `user.routes.ts` | Route map: `GET /`, `PATCH /:id/status`, etc. |
+
+#### 📁 `modules/projects/`
+| File | What it does |
+|---|---|
+| `project.schema.ts` | Valibot schemas for create and update — name required on create, all optional on update |
+| `project.controller.ts` | HTTP layer: handles list, create, update, delete, deleted-list requests |
+| `project.service.ts` | Business logic: create project, cascading delete guard (checks all tasks COMPLETED), soft-delete |
+| `project.routes.ts` | Route map: `GET /`, `POST /`, `GET /deleted`, `PUT /:id`, `DELETE /:id` |
+
+#### 📁 `modules/tasks/`
+| File | What it does |
+|---|---|
+| `task.schema.ts` | Valibot schemas with strict picklists for `status` (`PENDING/IN_PROGRESS/COMPLETED`) and `priority` (`URGENT/HIGH/MEDIUM/LOW`) |
+| `task.controller.ts` | HTTP layer: enforces ADMIN/DEVELOPER role rules (admin can't update status, developer can only update their own tasks) |
+| `task.service.ts` | Business logic: multi-developer assignment using `task_assignments`, case-insensitive filtering, sorting, pagination |
+| `task.routes.ts` | Route map: `GET /`, `POST /`, `GET /deleted`, `PUT /:id`, `DELETE /:id` |
+
+---
+
+### 📁 `src/oauth_archive/`
+> **Old OAuth implementation files.** These were part of a previous Google/GitHub OAuth attempt and are kept for reference only. They are **not used** in the active application.
+
+---
+
+## 🗺️ The Big Picture (How They All Connect)
+
+```
+HTTP Request
+     │
+     ▼
+ server.ts  (starts the server)
+     │
+     ▼
+   app.ts  (routes + error handler registered)
+     │
+     ▼
+ middlewares/  (auth check → role check)
+     │
+     ▼
+ modules/*/routes.ts  (which URL?)
+     │
+     ▼
+ modules/*/controller.ts  (read request, validate with Valibot schema)
+     │
+     ▼
+ modules/*/service.ts  (business logic, DB queries via Drizzle)
+     │
+     ▼
+ drizzle/schema.ts → Aiven PostgreSQL  (actual data)
+     │
+     ▼
+ utils/response.ts  (format success response)
+     │
+     ▼
+HTTP Response  ✅
+```
